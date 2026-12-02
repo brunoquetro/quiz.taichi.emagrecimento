@@ -1,0 +1,26 @@
+Backup publico do funil https://yogafit.online/
+
+Este pacote contem:
+- index.html: copia do HTML publico do quiz
+- arquivos em _next/: JavaScript, CSS e fontes utilizados pela pagina
+- arquivos em uploads/: imagens do quiz encontradas publicamente
+- assets.txt: lista das URLs publicas dos recursos incluidos
+
+Arquivos estaticos:
+- O pacote inclui uma resposta de dados do Next.js em _next/data, necessaria para
+  hospedagens estaticas servirem a pagina sem a API interna do Next.js.
+- Os arquivos CSS, JavaScript, fontes e imagens baixados estao dentro do pacote.
+- Atencao: a configuracao do quiz esta em um campo criptografado no HTML. Por isso,
+  algumas imagens podem continuar sendo requisitadas do host original quando o
+  quiz e renderizado. A presenca das imagens em uploads/ nao garante que todas as
+  referencias internas criptografadas apontem para elas.
+
+Limitacao importante:
+Este pacote nao inclui o painel administrativo, banco de dados, configuracao privada
+nem o codigo-fonte original do construtor. O backup e uma captura publica, nao uma
+exportacao completa e editavel da plataforma.
+
+Para receber uma copia totalmente editavel, a alternativa tecnica recomendada e
+usar o cadastro original da hospedagem ou dominio para recuperar a conta, pedir
+restauracao ao provedor ou ao criador da plataforma e solicitar o banco de dados,
+o codigo-fonte e os arquivos do projeto.
